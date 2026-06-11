@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+<title>Honório Club Vilamoura — Mediterranean Dining at the Water's Edge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav on-dark" data-screen-label="Restaurant page">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="b-name">Honório</span><span class="b-sub">Vilamoura · Algarve</span></a>
+    <nav class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="rooms.html" data-i18n="nav.rooms">Rooms</a>
+      <a href="restaurant.html" class="active" data-i18n="nav.restaurant">Restaurant</a>
+      <a href="promotions.html" data-i18n="nav.promotions">Promotions</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang">
+        <button class="lang-btn" aria-label="Change language"><span class="lang-current">EN</span><svg viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="lang-menu">
+          <button data-lang-opt="en"><span class="flag">🇬🇧</span> English</button>
+          <button data-lang-opt="fr"><span class="flag">🇫🇷</span> Français</button>
+          <button data-lang-opt="pt"><span class="flag">🇵🇹</span> Português</button>
+        </div>
+      </div>
+      <a class="btn btn-primary btn-sm" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723" target="_blank" rel="noopener" data-i18n="cta.reserve">Reserve a Table</a>
+      <button class="hamburger" data-open-drawer aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- DRAWER -->
+<div class="drawer" id="drawer">
+  <div class="drawer-scrim" data-close-drawer></div>
+  <div class="drawer-panel">
+    <div class="drawer-top"><span class="brand"><span class="b-name">Honório</span><span class="b-sub">Vilamoura · Algarve</span></span><button class="drawer-close" data-close-drawer>×</button></div>
+    <nav class="drawer-links">
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="rooms.html" data-i18n="nav.rooms">Rooms</a>
+      <a href="restaurant.html" class="active" data-i18n="nav.restaurant">Restaurant</a>
+      <a href="promotions.html" data-i18n="nav.promotions">Promotions</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="drawer-cta">
+      <a class="btn btn-primary" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723" target="_blank" rel="noopener" data-i18n="cta.reserve">Reserve a Table</a>
+      <a class="btn btn-ghost" href="index.html" data-close-drawer data-i18n="nav.home">Home</a>
+    </div>
+    <div class="drawer-lang"><button data-lang-opt="en">EN</button><button data-lang-opt="fr">FR</button><button data-lang-opt="pt">PT</button></div>
+  </div>
+</div>
+
+<!-- SUBHERO -->
+<section class="subhero">
+  <img class="bg" src="https://cdn.thefork.com/tf-lab/image/upload/w_2000,h_1200,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/fe16f596-174c-448e-a8ce-4490fde07c86.jpg" alt="Pool terrace dining at dusk at Honório Club" />
+  <div class="wrap">
+    <div class="rating-pill"><span class="score">9.3</span><span class="rp-txt"><b>Excellent · TheFork</b><br>48 verified reviews</span></div>
+    <p class="eyebrow" style="color:#F2D9C5;">Honório Club Vilamoura</p>
+    <h1>Mediterranean Dining<br>at the Water's Edge</h1>
+    <p class="lead">A refined yet relaxed restaurant overlooking one of the largest pools in the Algarve.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723" target="_blank" rel="noopener">Reserve via TheFork ↗</a>
+      <a class="btn btn-light" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723/menu" target="_blank" rel="noopener">View Full Menu ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section" style="background:var(--cream);">
+  <div class="wrap" style="max-width:920px;text-align:center;">
+    <p class="eyebrow center-eb reveal">An evening to remember</p>
+    <p class="reveal d1" style="font-family:var(--serif);font-size:clamp(24px,3.2vw,38px);line-height:1.32;color:var(--ink);">Overlooking one of the largest pools in the Algarve, Honório Club offers a refined Mediterranean dining experience in an elegant yet relaxed setting — fresh salads, locally sourced fish, signature dishes, light snacks, refreshing cocktails, desserts and ice creams. Enjoyed by the water and, on select evenings, with live music.</p>
+    <div class="orn" style="margin-top:36px;"><span class="dot"></span></div>
+  </div>
+</section>
+
+<!-- GALLERY STRIP -->
+<section style="background:var(--cream);padding-bottom:clamp(40px,7vw,90px);">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;" class="reveal">
+      <div class="media-frame ratio-34"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_600,h_800,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/879d6a9f-d1a0-42cc-8393-cd45769d3a25.jpg" alt="Elegant outdoor dining"></div>
+      <div class="media-frame ratio-34"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_600,h_800,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/c9634390-848c-4a30-9e25-bacacd31eeae.jpg" alt="Modern restaurant interior"></div>
+      <div class="media-frame ratio-34"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_600,h_800,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/0ed77710-2550-4bd6-8816-f366ab32c398.jpg" alt="Garden patio dining"></div>
+      <div class="media-frame ratio-34"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_600,h_800,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/b82b6b15-d747-49e8-894b-01f06df8f552.jpg" alt="Contemporary dining room"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE HIGHLIGHTS -->
+<section class="section" style="background:var(--cream-deep);">
+  <div class="wrap">
+    <div class="center reveal" style="margin-bottom:50px;">
+      <p class="eyebrow center-eb">The experience</p>
+      <h2 class="h-section">More than a meal</h2>
+    </div>
+    <div class="icon-grid">
+      <div class="icon-card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 14c4-1 14-1 18 0" stroke-linecap="round"/><path d="M5 14v5h14v-5" stroke-linecap="round"/><path d="M9 9a3 3 0 016 0" stroke-linecap="round"/></svg></div><h3>Pool Terrace Dining</h3><p>Tables set by the water, under big parasols and warm pendant light as the sun goes down.</p></div>
+      <div class="icon-card reveal d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 18V5l11-2v13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div><h3>Live Music Evenings</h3><p>On select evenings, live music sets the mood for a long, lingering dinner by the pool.</p></div>
+      <div class="icon-card reveal d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2C9 6 7 8 7 12a5 5 0 0010 0c0-4-2-6-5-10z" stroke-linejoin="round"/></svg></div><h3>Fresh Mediterranean Cuisine</h3><p>Locally sourced fish, vibrant salads and signature dishes, prepared with care.</p></div>
+      <div class="icon-card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h14l-7 8z" stroke-linejoin="round"/><path d="M12 12v6M8 20h8" stroke-linecap="round"/></svg></div><h3>Cocktails &amp; Beverages</h3><p>Refreshing cocktails and an excellent wine &amp; champagne list to suit every table.</p></div>
+      <div class="icon-card reveal d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.4"/><path d="M3 19c0-3 2.5-5 6-5s6 2 6 5M15 19c0-2 1-3.4 3-3.4S21 17 21 19" stroke-linecap="round"/></svg></div><h3>Family-Friendly</h3><p>Welcoming and comfortable for every age — a relaxed spot for lunch or dinner together.</p></div>
+      <div class="icon-card reveal d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l2.5 5 5.5.8-4 3.9 1 5.5L12 16l-5 2.6 1-5.5-4-3.9 5.5-.8z" stroke-linejoin="round"/></svg></div><h3>Open to Non-Guests</h3><p>You don't need to be staying with us — everyone is welcome at Honório Club.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU HIGHLIGHTS -->
+<section class="section" style="background:var(--cream);">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <p class="eyebrow">From the kitchen</p>
+        <h2 class="h-section">Guest favourites</h2>
+        <p class="muted" style="margin-top:16px;max-width:42ch;">International cuisine with a Mediterranean heart. Average à la carte spend around <b>€24</b> per person.</p>
+        <div class="menu-list" style="margin-top:24px;">
+          <div class="menu-item"><div style="flex:1;"><div style="display:flex;align-items:baseline;gap:14px;"><h3>Novilho Crocante</h3><span class="menu-dots"></span><span class="menu-price">20,5&nbsp;€</span></div><p class="menu-desc">Crispy beef · noodles, lettuce, cucumber, carrot, marinated onion, sesame seeds, chilli sauce, citrus.</p></div></div>
+          <div class="menu-item"><div style="flex:1;"><div style="display:flex;align-items:baseline;gap:14px;"><h3>Caesar — Chicken</h3><span class="menu-dots"></span><span class="menu-price">16&nbsp;€</span></div><p class="menu-desc">Bacon, lettuce, croutons, parmesan, Caesar dressing.</p></div></div>
+          <div class="menu-item"><div style="flex:1;"><div style="display:flex;align-items:baseline;gap:14px;"><h3>Caesar — Prawn</h3><span class="menu-dots"></span><span class="menu-price">18&nbsp;€</span></div><p class="menu-desc">Bacon, lettuce, croutons, parmesan, Caesar dressing.</p></div></div>
+        </div>
+        <div style="margin-top:30px;"><a class="btn btn-blue" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723/menu" target="_blank" rel="noopener">View Full Menu ↗</a></div>
+      </div>
+      <div class="reveal d2">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <div class="media-frame ratio-11"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_640,h_640,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/1602cbeb-c709-44d2-bc49-be3a4284ab6e.jpg" alt="Creamy burrata over roasted beetroot"></div>
+          <div class="media-frame ratio-11"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_640,h_640,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/0285a67e-99a4-4d4c-9909-c841894722fd.jpg" alt="Fresh salmon, avocado and mango bowl"></div>
+          <div class="media-frame ratio-11"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_640,h_640,c_fill,q_auto,f_jpg/customer/4a861542-8604-426e-b03a-552441c63c93/ea5cb0b2-b2f5-4de8-92a0-de1bd3a4280f.jpg" alt="Ribeye with fries and creamy risotto"></div>
+          <div class="media-frame ratio-11"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_640,h_640,c_fill,q_auto,f_jpg/customer/4a861542-8604-426e-b03a-552441c63c93/8d871812-8557-46b0-b620-81fc830d3ba7.jpg" alt="Pistachio dessert bar with red fruits"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RATING + HOURS -->
+<section class="section" style="background:var(--cream-deep);">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <p class="eyebrow">Rated by real guests</p>
+        <h2 class="h-section">Excellent on TheFork</h2>
+        <div style="display:flex;align-items:center;gap:24px;margin-top:24px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:baseline;gap:6px;"><span style="font-family:var(--serif);font-size:84px;line-height:.9;color:var(--terracotta-deep);">9.3</span><span style="font-size:22px;color:var(--ink-faint);">/10</span></div>
+          <div>
+            <div class="stars" style="font-size:24px;">★★★★★</div>
+            <div class="muted" style="font-size:15px;margin-top:4px;">48 verified reviews · 42 in the last 30 days</div>
+          </div>
+        </div>
+        <div style="margin-top:30px;display:grid;gap:16px;max-width:420px;">
+          <div><div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:6px;"><span>Food</span><span>9.3</span></div><div style="height:6px;background:var(--sand);border-radius:99px;"><div style="height:100%;width:93%;background:var(--terracotta);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:6px;"><span>Service</span><span>9.2</span></div><div style="height:6px;background:var(--sand);border-radius:99px;"><div style="height:100%;width:92%;background:var(--terracotta);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:6px;"><span>Ambience</span><span>9.5</span></div><div style="height:6px;background:var(--sand);border-radius:99px;"><div style="height:100%;width:95%;background:var(--terracotta);border-radius:99px;"></div></div></div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <div class="hours-card">
+          <p class="eyebrow" style="color:#F2D9C5;">Opening hours</p>
+          <h3>When we're open</h3>
+          <div class="hours-row"><span class="hr-l">Bar<span>Wednesday – Monday</span></span><span class="hr-r">9:00am – 11:00pm</span></div>
+          <div class="hours-row"><span class="hr-l">Kitchen<span>Wednesday – Monday</span></span><span class="hr-r">9:00am – 10:00pm</span></div>
+          <div class="hours-row"><span class="hr-l">Tuesday<span>Bar service only</span></span><span class="hr-r">9:30am – 6:30pm</span></div>
+          <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+            <a class="btn btn-light" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723" target="_blank" rel="noopener" style="flex:1;">Reserve via TheFork ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" style="background:var(--cream);">
+  <div class="wrap">
+    <div class="center reveal" style="margin-bottom:48px;">
+      <p class="eyebrow center-eb">In their words</p>
+      <h2 class="h-section">What our guests say</h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card reveal">
+        <div class="rev-top"><div class="rev-ava">M</div><div><div class="rev-name">Marília P.</div><div class="rev-date">4 days ago · verified diner</div></div><div class="rev-score">10</div></div>
+        <p class="rev-text">"Lovely atmosphere, attentive staff, and the food was spectacular."</p>
+        <div class="rev-photo"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_700,h_440,c_fill,q_auto,f_jpg/customer/4a861542-8604-426e-b03a-552441c63c93/8d871812-8557-46b0-b620-81fc830d3ba7.jpg" alt="Pistachio dessert"></div>
+      </div>
+      <div class="rev-card reveal d1">
+        <div class="rev-top"><div class="rev-ava">I</div><div><div class="rev-name">Inês C.</div><div class="rev-date">2 weeks ago · verified diner</div></div><div class="rev-score">10</div></div>
+        <p class="rev-text">"Spectacular food, an incredible atmosphere with live music, a lovely view over the pool and very friendly staff!"</p>
+        <div class="rev-photo"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_700,h_440,c_fill,q_auto,f_jpg/customer/4a861542-8604-426e-b03a-552441c63c93/ea5cb0b2-b2f5-4de8-92a0-de1bd3a4280f.jpg" alt="Ribeye steak with sides"></div>
+      </div>
+      <div class="rev-card reveal">
+        <div class="rev-top"><div class="rev-ava">J</div><div><div class="rev-name">Júlia L.</div><div class="rev-date">10 days ago · verified diner</div></div><div class="rev-score">10</div></div>
+        <p class="rev-text">"We were so pleasantly surprised. Beside a pool with a bar, it's a relaxed, welcoming setting. The menu is varied and service was excellent — special mention to Uruja for her warmth and professionalism."</p>
+        <div class="rev-photo"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_700,h_440,c_fill,q_auto,f_jpg/customer/4a861542-8604-426e-b03a-552441c63c93/1cba3692-c4cf-41cf-bb86-587aaaefcd38.jpg" alt="Outdoor deck dining area"></div>
+      </div>
+      <div class="rev-card reveal d1">
+        <div class="rev-top"><div class="rev-ava">F</div><div><div class="rev-name">Filipe D.</div><div class="rev-date">17 days ago · verified diner</div></div><div class="rev-score">10</div></div>
+        <p class="rev-text">"Top atmosphere. Live music that evening, a charcuterie board and tiger prawns of excellent quality. Friendly, skilled service."</p>
+        <div class="rev-photo"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_700,h_440,c_fill,q_auto,f_jpg/customer/4a861542-8604-426e-b03a-552441c63c93/04a09d81-23ba-42fc-af8d-bda3df9418e9.jpg" alt="Steak and grilled prawn"></div>
+      </div>
+    </div>
+    <div class="center" style="margin-top:40px;">
+      <a class="textlink" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723/avaliacoes" target="_blank" rel="noopener" style="justify-content:center;">Read all 48 reviews on TheFork <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVATE EVENTS / CTA -->
+<section class="resto-band section" style="min-height:auto;">
+  <div class="bg"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_1900,h_1000,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/58c62b16-c62d-4f02-a768-b98dfc71b0e7.jpg" alt="Honório Club interior"></div>
+  <div class="wrap center" style="position:relative;z-index:2;max-width:760px;">
+    <p class="eyebrow center-eb" style="color:#F2D9C5;">Private events &amp; group dining</p>
+    <h2 class="h-display" style="color:#fff;font-size:clamp(36px,5vw,64px);">Celebrate by the water</h2>
+    <p class="lead" style="color:rgba(255,255,255,.9);margin:18px auto 0;max-width:50ch;">Available for private events and group dining — contact us for availability and we'll help you plan something memorable.</p>
+    <div class="hero-cta" style="justify-content:center;margin-top:32px;">
+      <a class="btn btn-primary" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723" target="_blank" rel="noopener">Reserve via TheFork ↗</a>
+      <a class="btn btn-light" href="contact.html">Contact for Events</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand"><span class="b-name">Honório</span><span class="b-sub">Vilamoura · Algarve</span></div>
+        <p style="margin-top:18px;font-size:14.5px;max-width:34ch;">Family-run holiday apartments with exotic gardens, one of the largest pools in the Algarve, and the Honório Club restaurant.</p>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/honoriopoollounge/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+          <a href="https://www.tripadvisor.pt/Hotel_Review-g227947-d1053865-Reviews-Apartamentos_Honorio-Vilamoura_Quarteira_Faro_District_Algarve.html" target="_blank" rel="noopener" aria-label="TripAdvisor"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="7.5" cy="13" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="16.5" cy="13" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 13h0M16.5 13h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 9c2.5-2 13.5-2 16 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col"><h5>Explore</h5><ul><li><a href="rooms.html" data-i18n="nav.rooms">Rooms</a></li><li><a href="restaurant.html" data-i18n="nav.restaurant">Restaurant</a></li><li><a href="promotions.html" data-i18n="nav.promotions">Promotions</a></li><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="contact.html" data-i18n="nav.contact">Contact</a></li></ul></div>
+      <div class="foot-col"><h5>Good to know</h5><ul><li><a href="#">AL Number</a></li><li><a href="#">Livro de Reclamações</a></li><li><a href="#">Rules &amp; Regulations</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      <div class="foot-col"><h5>Find us</h5>
+        <div class="foot-contact-line">📍 Rua de Volta do Remo, Vilamoura,<br>Faro, 8125-213, Portugal</div>
+        <div class="foot-contact-line">📞 <a href="tel:+351912391989">+351 912 391 989</a></div>
+        <div class="foot-contact-line">✉ <a href="mailto:geral@apartamentoshonorio.com">geral@apartamentoshonorio.com</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Apartamentos Honório — Vilamoura. All rights reserved.</span>
+      <div class="foot-lang"><button data-lang-opt="en">EN</button><button data-lang-opt="fr">FR</button><button data-lang-opt="pt">PT</button></div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351912391989" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.6.2-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-1.7-.9-2.8-1.5-4-3.4-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5 0-.2-.6-1.5-.9-2.1-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1 1.8-1 2.9 0 1.7 1.2 3.3 1.4 3.6.2.2 2.4 3.7 5.9 5.1 2.1.9 2.9.9 4 .8.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3M12 21.5c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.6.9.9-3.5-.2-.4C2.6 15 2.1 13.2 2.1 11.4 2.1 6 6.5 1.6 12 1.6c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.5-4.4 9.9-9.8 9.9" /></svg>
+  <span class="wa-label">Chat with us</span>
+</a>
+
+<script src="site.js"></script>
+</body>
+</html>

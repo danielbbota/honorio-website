@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+<title>Apartamentos Honório — Vilamoura | Algarve's Hidden Gem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav on-dark" data-screen-label="Homepage">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="b-name">Honório</span>
+      <span class="b-sub">Vilamoura · Algarve</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+      <a href="rooms.html" data-i18n="nav.rooms">Rooms</a>
+      <a href="restaurant.html" data-i18n="nav.restaurant">Restaurant</a>
+      <a href="promotions.html" data-i18n="nav.promotions">Promotions</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang">
+        <button class="lang-btn" aria-label="Change language">
+          <span class="lang-current">EN</span>
+          <svg viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="lang-menu">
+          <button data-lang-opt="en"><span class="flag">🇬🇧</span> English</button>
+          <button data-lang-opt="fr"><span class="flag">🇫🇷</span> Français</button>
+          <button data-lang-opt="pt"><span class="flag">🇵🇹</span> Português</button>
+        </div>
+      </div>
+      <a class="btn btn-primary btn-sm" href="#book" data-i18n="cta.book">Book Now</a>
+      <button class="hamburger" data-open-drawer aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MOBILE DRAWER ================= -->
+<div class="drawer" id="drawer">
+  <div class="drawer-scrim" data-close-drawer></div>
+  <div class="drawer-panel">
+    <div class="drawer-top">
+      <span class="brand"><span class="b-name">Honório</span><span class="b-sub">Vilamoura · Algarve</span></span>
+      <button class="drawer-close" data-close-drawer aria-label="Close menu">×</button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+      <a href="rooms.html" data-i18n="nav.rooms">Rooms</a>
+      <a href="restaurant.html" data-i18n="nav.restaurant">Restaurant</a>
+      <a href="promotions.html" data-i18n="nav.promotions">Promotions</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="drawer-cta">
+      <a class="btn btn-primary" href="#book" data-close-drawer data-i18n="cta.book">Book Now</a>
+      <a class="btn btn-ghost" href="restaurant.html" data-i18n="cta.reserve">Reserve a Table</a>
+    </div>
+    <div class="drawer-lang">
+      <button data-lang-opt="en">EN</button>
+      <button data-lang-opt="fr">FR</button>
+      <button data-lang-opt="pt">PT</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="https://webbox.imgix.net/images/edutxmlimlafdgej/39963735-3128-466f-b100-f13465f27f35.jpg?auto=format,compress&fit=crop&crop=entropy&w=2000&h=1300" alt="The pool and gardens at Apartamentos Honório, Vilamoura" />
+  </div>
+  <div class="hero-inner">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#F2D9C5;">Apartamentos Honório · Vilamoura, Algarve</p>
+      <h1>Vilamoura's<br>Hidden Gem</h1>
+      <p class="lead">Charming apartments, exotic gardens & one of the largest pools in the Algarve — from our family to yours.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="rooms.html">Explore Rooms</a>
+        <a class="btn btn-light" href="restaurant.html">Reserve a Table at Honório Club</a>
+      </div>
+
+      <form class="booking floating" data-booking id="book">
+        <div class="bk-field">
+          <label>Arrival</label>
+          <input type="date" name="arrival" required />
+        </div>
+        <div class="bk-field">
+          <label>Departure</label>
+          <input type="date" name="departure" required />
+        </div>
+        <div class="bk-field">
+          <label>Guests</label>
+          <select name="guests">
+            <option>2 guests</option><option>1 guest</option><option>3 guests</option>
+            <option>4 guests</option><option>5 guests</option><option>6 guests</option>
+            <option>7 guests</option><option>8 guests</option>
+          </select>
+        </div>
+        <button class="btn btn-blue" type="submit" data-i18n="cta.book">Book Now</button>
+      </form>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<!-- ================= FAMILY STORY ================= -->
+<section class="section" style="background:var(--cream);">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-media reveal">
+        <div class="img-stack">
+          <div class="back media-frame ratio-43">
+            <img src="https://cdn.thefork.com/tf-lab/image/upload/w_1100,h_850,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/0a79210a-57be-483c-9ece-d89294cc7bf7.jpg" alt="The resort pool surrounded by palms and loungers" />
+          </div>
+          <div class="front media-frame ratio-11">
+            <img src="https://cdn.thefork.com/tf-lab/image/upload/w_600,h_600,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/0ed77710-2550-4bd6-8816-f366ab32c398.jpg" alt="Lush garden patio" />
+          </div>
+          <div class="img-badge">
+            <div><div class="big">Est.</div><div class="small">Family run</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="split-body reveal d1">
+        <p class="eyebrow">From our family to yours</p>
+        <h2 class="h-section">Three generations<br>of Algarve warmth</h2>
+        <p class="lead" style="margin-top:22px;">For us, hospitality has always been about more than providing accommodation — it is about creating a place where generations come together, where laughter fills the air, and where every guest feels truly at home.</p>
+        <p class="muted" style="margin-top:16px;">What began as a small family project has grown with the same values that inspired it from the very beginning: warmth, care, authenticity, and personal attention to every detail. Our greatest joy is seeing families return year after year — welcomed with open arms, just like family.</p>
+        <div class="stat-row">
+          <div class="stat"><div class="n">12</div><div class="l">Apartment types</div></div>
+          <div class="stat"><div class="n">9.3</div><div class="l">Restaurant rating</div></div>
+          <div class="stat"><div class="n">1 of</div><div class="l">Largest pools in the Algarve</div></div>
+        </div>
+        <div style="margin-top:30px;"><a class="textlink" href="about.html">Read our story <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROOMS CAROUSEL ================= -->
+<section class="section" style="background:var(--cream-deep);">
+  <div class="wrap">
+    <div class="carousel-head reveal">
+      <div>
+        <p class="eyebrow">Where you'll stay</p>
+        <h2 class="h-section">Apartments for every kind of stay</h2>
+      </div>
+      <div style="display:flex;align-items:center;gap:22px;">
+        <a class="textlink" href="rooms.html">View all 12 <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="carousel-nav">
+          <button class="cnav" data-prev aria-label="Previous"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M11 3l-6 6 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="cnav" data-next aria-label="Next"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M7 3l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="carousel reveal d1" data-carousel>
+      <div class="carousel-track">
+
+        <article class="room-card">
+          <div class="room-media"><span class="room-tag">Pool View</span><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/7c5fe69a-5321-4ba1-b3b8-70737a4c53f5.jpg?auto=format,compress&fit=crop&crop=entropy&w=750&h=600" alt="Superior Pool View 164" /></div>
+          <div class="room-body">
+            <h3>Superior Pool View 164</h3>
+            <p class="muted" style="font-size:14.5px;">A modern two-bedroom apartment on the first floor with a bright seating room and a private terrace.</p>
+            <ul class="room-feat"><li>Sleeps 4 · double + twin</li><li>Private terrace with BBQ</li><li>A/C in every room</li></ul>
+            <div class="room-foot"><a class="textlink" href="rooms.html">Learn more <svg width="18" height="11" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-media"><span class="room-tag">Deluxe</span><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/52edb283-6861-4557-a325-996fc19e7768.jpg?auto=format,compress&fit=crop&crop=entropy&w=750&h=600" alt="Deluxe apartment" /></div>
+          <div class="room-body">
+            <h3>Deluxe</h3>
+            <p class="muted" style="font-size:14.5px;">A spacious deluxe apartment with a mezzanine double bed accessible by stairs — perfect for larger families.</p>
+            <ul class="room-feat"><li>Sleeps 6 · mezzanine</li><li>Bright seating room</li><li>A/C in every room</li></ul>
+            <div class="room-foot"><a class="textlink" href="rooms.html">Learn more <svg width="18" height="11" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-media"><span class="room-tag">Garden View</span><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/074d1b69-015c-449d-a6cc-6886fd394b5b.jpg?auto=format,compress&fit=crop&crop=entropy&w=750&h=600" alt="Superior Garden View 146" /></div>
+          <div class="room-body">
+            <h3>Superior Garden View 146</h3>
+            <p class="muted" style="font-size:14.5px;">A modern first-floor apartment overlooking the gardens, with an equipped kitchen with oven.</p>
+            <ul class="room-feat"><li>Sleeps 4 · double + twin</li><li>Garden-view terrace</li><li>A/C in every room</li></ul>
+            <div class="room-foot"><a class="textlink" href="rooms.html">Learn more <svg width="18" height="11" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-media"><span class="room-tag">Classic</span><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/38abd7d9-8852-4b41-a075-dea0dcaca7cb.jpg?auto=format,compress&fit=crop&crop=entropy&w=750&h=600" alt="Classic Algarve 131" /></div>
+          <div class="room-body">
+            <h3>Classic Algarve 131</h3>
+            <p class="muted" style="font-size:14.5px;">A vintage first-floor apartment with two double bedrooms and a kitchen with oven, dishwasher & coffee machine.</p>
+            <ul class="room-feat"><li>Sleeps 4 · two doubles</li><li>Dishwasher & coffee machine</li><li>A/C throughout</li></ul>
+            <div class="room-foot"><a class="textlink" href="rooms.html">Learn more <svg width="18" height="11" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-media"><span class="room-tag">Top Floor</span><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/cf49f113-8f06-4479-939c-95196e4340ed.jpeg?auto=format,compress&fit=crop&crop=entropy&w=750&h=600" alt="Superior Top Floor 129" /></div>
+          <div class="room-body">
+            <h3>Superior Top Floor 129</h3>
+            <p class="muted" style="font-size:14.5px;">A modern two-bedroom apartment on the 2nd floor with a bright seating room and private terrace.</p>
+            <ul class="room-feat"><li>Sleeps 4 · double + twin</li><li>Elevated terrace views</li><li>A/C in every room</li></ul>
+            <div class="room-foot"><a class="textlink" href="rooms.html">Learn more <svg width="18" height="11" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-media"><span class="room-tag">Standard</span><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/4a9aef58-9b98-4a93-9504-7c009d60a635.jpg?auto=format,compress&fit=crop&crop=entropy&w=750&h=600" alt="Standard apartment" /></div>
+          <div class="room-body">
+            <h3>Standard</h3>
+            <p class="muted" style="font-size:14.5px;">A spacious two-bedroom apartment with a seating room, satellite TV, a bathroom and a separate toilet room.</p>
+            <ul class="room-feat"><li>Sleeps 4 · double + twin</li><li>Private terrace with BBQ</li><li>A/C in every room</li></ul>
+            <div class="room-foot"><a class="textlink" href="rooms.html">Learn more <svg width="18" height="11" viewBox="0 0 20 12" fill="none"><path d="M1 6h17M13 1l5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESTAURANT HIGHLIGHT ================= -->
+<section class="resto-band section" data-screen-label="Restaurant highlight">
+  <div class="bg"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_1900,h_1100,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/fe16f596-174c-448e-a8ce-4490fde07c86.jpg" alt="Pool terrace dining at dusk" /></div>
+  <div class="wrap">
+    <div class="resto-grid">
+      <div class="reveal">
+        <div class="rating-pill">
+          <span class="score">9.3</span>
+          <span class="rp-txt"><b>Excellent on TheFork</b><br>48 verified reviews</span>
+        </div>
+        <p class="eyebrow" style="color:#F2D9C5;">Honório Club Vilamoura</p>
+        <h2 class="h-display" style="font-size:clamp(40px,5.4vw,72px);">Mediterranean dining at the water's edge</h2>
+        <p class="lead" style="color:rgba(255,255,255,.9);margin-top:22px;">Overlooking one of the largest pools in the Algarve, our in-house restaurant offers a refined Mediterranean experience in an elegant yet relaxed setting — fresh fish, signature dishes, cocktails and, on select evenings, live music.</p>
+        <div class="hero-cta" style="margin-top:32px;">
+          <a class="btn btn-primary" href="restaurant.html">Discover Honório Club</a>
+          <a class="btn btn-light" href="https://www.thefork.pt/restaurante/honorio-club-vilamoura-r860723" target="_blank" rel="noopener">Reserve via TheFork ↗</a>
+        </div>
+      </div>
+      <div class="reveal d2">
+        <div class="resto-mini">
+          <img src="https://cdn.thefork.com/tf-lab/image/upload/w_900,h_560,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/879d6a9f-d1a0-42cc-8393-cd45769d3a25.jpg" alt="Elegant outdoor dining" />
+          <img src="https://cdn.thefork.com/tf-lab/image/upload/w_500,h_500,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/1602cbeb-c709-44d2-bc49-be3a4284ab6e.jpg" alt="Burrata with roasted beetroot" />
+          <img src="https://cdn.thefork.com/tf-lab/image/upload/w_500,h_500,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/0285a67e-99a4-4d4c-9909-c841894722fd.jpg" alt="Fresh salmon bowl" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= POOL ================= -->
+<section class="pool-band" data-screen-label="Pool highlight">
+  <div class="bg"><img src="https://cdn.thefork.com/tf-lab/image/upload/w_1900,h_1200,c_fill,q_auto,f_jpg/restaurant/4a861542-8604-426e-b03a-552441c63c93/0a79210a-57be-483c-9ece-d89294cc7bf7.jpg" alt="One of the largest pools in the Algarve" /></div>
+  <div class="wrap">
+    <div class="pool-card reveal">
+      <p class="eyebrow" style="color:#F2D9C5;">The heart of the resort</p>
+      <h2 class="h-display" style="color:#fff;font-size:clamp(40px,5.6vw,76px);">One of the largest pools in the Algarve</h2>
+      <p class="lead" style="color:rgba(255,255,255,.9);margin-top:20px;">Sun loungers, palm-shaded corners and a wonderfully relaxed atmosphere — the pool is where days at Honório slow down. Take a morning swim, settle in for the afternoon, and let the children play.</p>
+      <div style="margin-top:28px;"><span class="pill-hours">☀ Open every day · 9:30am – 6:00pm</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ATTRACTIONS ================= -->
+<section class="section" style="background:var(--cream);">
+  <div class="wrap">
+    <div class="carousel-head reveal">
+      <div>
+        <p class="eyebrow">Explore the Algarve</p>
+        <h2 class="h-section">Wonders on your doorstep</h2>
+      </div>
+      <div class="carousel-nav">
+        <button class="cnav" data-prev aria-label="Previous"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M11 3l-6 6 6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="cnav" data-next aria-label="Next"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M7 3l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="carousel reveal d1" data-carousel>
+      <div class="carousel-track">
+        <article class="attr-card"><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/a3cc7f29-e297-458d-9ed6-21ef960262d8.jpeg?auto=format,compress&fit=crop&crop=entropy&w=640&h=850" alt="Benagil Caves" /><div class="attr-body"><h3>Benagil Caves</h3><p>World-famous sea caves with dramatic rock formations and an iconic skylight — reachable by boat, kayak or paddleboard. Book your tour with us!</p></div></article>
+        <article class="attr-card"><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/a72cc18c-5ea3-4b34-9dbd-ba4166502990.jpg?auto=format,compress&fit=crop&crop=entropy&w=640&h=850" alt="Vilamoura Marina" /><div class="attr-body"><h3>Vilamoura Marina</h3><p>One of Europe's finest marinas — stylish restaurants, lively bars and luxury yachts. Perfect for an evening stroll and waterfront dining.</p></div></article>
+        <article class="attr-card"><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/5aed6ba5-5fec-48c0-931d-f831581325b3.jpeg?auto=format,compress&fit=crop&crop=entropy&w=640&h=850" alt="Falésia & Quarteira beaches" /><div class="attr-body"><h3>Falésia & Quarteira Beaches</h3><p>Golden sand and calm waters at Quarteira, lively shores at Vilamoura, and Falésia's dramatic red cliffs — a coastline for everyone.</p></div></article>
+        <article class="attr-card"><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/6c214ef9-a489-4960-b0cf-8bee66d59597.jpeg?auto=format,compress&fit=crop&crop=entropy&w=640&h=850" alt="Aquashow Park" /><div class="attr-body"><h3>Aquashow Park</h3><p>One of Portugal's largest water parks in nearby Quarteira — thrilling slides, a wave pool, a lazy river and dedicated children's areas.</p></div></article>
+        <article class="attr-card"><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/235ee7bd-5769-4f6f-aca3-3a7d77b2d85e.jpeg?auto=format,compress&fit=crop&crop=entropy&w=640&h=850" alt="Quarteira Fish Market" /><div class="attr-body"><h3>Quarteira Fish Market</h3><p>A traditional market brimming with freshly caught fish and seafood — a true taste of the region's fishing heritage and coastal culture.</p></div></article>
+        <article class="attr-card"><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/b436ef10-20d3-45e1-b0a9-da78cefeecab.jpeg?auto=format,compress&fit=crop&crop=entropy&w=640&h=850" alt="Vilamoura golf" /><div class="attr-body"><h3>Vilamoura Golf</h3><p>A world-renowned golf destination — the Dom Pedro Old Course, Victoria and Millennium courses, set among beautiful landscapes.</p></div></article>
+        <article class="attr-card"><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/b9370de6-120c-46a7-a28b-d4f7952f49dd.jpeg?auto=format,compress&fit=crop&crop=entropy&w=640&h=850" alt="Ria Formosa Nature Park" /><div class="attr-body"><h3>Ria Formosa Nature Park</h3><p>A stunning coastal lagoon and protected reserve — diverse wildlife, salt flats and scenic waterways. A paradise for nature lovers.</p></div></article>
+        <article class="attr-card"><img src="https://webbox.imgix.net/images/edutxmlimlafdgej/d6dfd960-2130-49a2-ab64-21bc49f0763a.jpeg?auto=format,compress&fit=crop&crop=entropy&w=640&h=850" alt="Loulé Market" /><div class="attr-body"><h3>Loulé Market</h3><p>A historic town with picturesque streets and the iconic neo-Moorish Mercado Municipal — regional products, fresh produce and local delicacies.</p></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AWARDS / TRUST ================= -->
+<section class="section" style="background:var(--cream-deep);">
+  <div class="wrap center">
+    <p class="eyebrow center-eb">Recognised & recommended</p>
+    <h2 class="h-section" style="margin-bottom:14px;">Trusted by families & travellers</h2>
+    <div class="orn" style="margin-bottom:48px;"><span class="dot"></span></div>
+    <div class="trust-row reveal">
+      <div class="trust-item">
+        <div class="trust-score">9.3<span style="font-size:24px;color:var(--ink-faint);">/10</span></div>
+        <div class="stars">★★★★★</div>
+        <div class="ti-label">Honório Club · TheFork<br>48 verified reviews</div>
+      </div>
+      <div class="trust-item">
+        <img src="https://webbox.imgix.net/images/edutxmlimlafdgej/abd0f9f9-4a71-4f3d-8454-646f1015a10f.png?auto=format,compress&h=300" alt="Travellers' award" />
+        <div class="ti-label">Travellers' Choice<br>Award</div>
+      </div>
+      <div class="trust-item">
+        <img src="https://webbox.imgix.net/images/edutxmlimlafdgej/6e046000-5f47-40ab-bd51-9735cd97be66.jpg?auto=format,compress&h=300" alt="Guest recognition award" />
+        <div class="ti-label">Guest Recognition<br>Apartamentos Honório</div>
+      </div>
+      <div class="trust-item">
+        <div class="stars" style="font-size:28px;">★★★★★</div>
+        <div class="ti-label" style="max-width:180px;">Loved on TripAdvisor by<br>returning families</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOK CTA ================= -->
+<section class="section" style="background:var(--blue);color:#fff;">
+  <div class="wrap center">
+    <p class="eyebrow center-eb" style="color:#F2D9C5;">Best price guaranteed</p>
+    <h2 class="h-section" style="color:#fff;">Your Algarve escape, one click away</h2>
+    <p class="lead" style="color:rgba(255,255,255,.86);max-width:54ch;margin:18px auto 0;">Tell us your dates and we'll find you the best available rate — direct, with no middleman.</p>
+    <form class="booking" data-booking style="max-width:880px;margin:38px auto 0;">
+      <div class="bk-field"><label>Arrival</label><input type="date" name="arrival" required /></div>
+      <div class="bk-field"><label>Departure</label><input type="date" name="departure" required /></div>
+      <div class="bk-field"><label>Guests</label>
+        <select name="guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option><option>7 guests</option><option>8 guests</option></select>
+      </div>
+      <button class="btn btn-primary" type="submit" data-i18n="cta.book">Book Now</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand"><span class="b-name">Honório</span><span class="b-sub">Vilamoura · Algarve</span></div>
+        <p style="margin-top:18px;font-size:14.5px;max-width:34ch;">Family-run holiday apartments with exotic gardens, one of the largest pools in the Algarve, and the Honório Club restaurant.</p>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/honoriopoollounge/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+          <a href="https://www.tripadvisor.pt/Hotel_Review-g227947-d1053865-Reviews-Apartamentos_Honorio-Vilamoura_Quarteira_Faro_District_Algarve.html" target="_blank" rel="noopener" aria-label="TripAdvisor"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="7.5" cy="13" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="16.5" cy="13" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 13h0M16.5 13h0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 9c2.5-2 13.5-2 16 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="rooms.html" data-i18n="nav.rooms">Rooms</a></li>
+          <li><a href="restaurant.html" data-i18n="nav.restaurant">Restaurant</a></li>
+          <li><a href="promotions.html" data-i18n="nav.promotions">Promotions</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Good to know</h5>
+        <ul>
+          <li><a href="#">AL Number</a></li>
+          <li><a href="#">Livro de Reclamações</a></li>
+          <li><a href="#">Rules &amp; Regulations</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Find us</h5>
+        <div class="foot-contact-line">📍 Rua de Volta do Remo, Vilamoura,<br>Faro, 8125-213, Portugal</div>
+        <div class="foot-contact-line">📞 <a href="tel:+351912391989">+351 912 391 989</a></div>
+        <div class="foot-contact-line">✉ <a href="mailto:geral@apartamentoshonorio.com">geral@apartamentoshonorio.com</a></div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> Apartamentos Honório — Vilamoura. All rights reserved.</span>
+      <div class="foot-lang">
+        <button data-lang-opt="en">EN</button>
+        <button data-lang-opt="fr">FR</button>
+        <button data-lang-opt="pt">PT</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= WHATSAPP ================= -->
+<a class="wa-float" href="https://wa.me/351912391989" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.6.2-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-1.7-.9-2.8-1.5-4-3.4-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5 0-.2-.6-1.5-.9-2.1-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1 1.8-1 2.9 0 1.7 1.2 3.3 1.4 3.6.2.2 2.4 3.7 5.9 5.1 2.1.9 2.9.9 4 .8.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3M12 21.5c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.6.9.9-3.5-.2-.4C2.6 15 2.1 13.2 2.1 11.4 2.1 6 6.5 1.6 12 1.6c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.5-4.4 9.9-9.8 9.9" /></svg>
+  <span class="wa-label">Chat with us</span>
+</a>
+
+<script src="site.js"></script>
+</body>
+</html>
